@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  font-family: 'Clarity City';
+  scroll-behavior: smooth;
+}
+
+html {
+  scroll-behavior: smooth;
+}
